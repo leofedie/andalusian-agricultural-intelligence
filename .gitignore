@@ -1,0 +1,30 @@
+# Generated data and indexes
+opm_access_test/
+*.faiss
+*.npy
+*.npz
+*.pdf
+*.safetensors
+*.bin
+*.pt
+*.pth
+models/
+cache/
+.cache/
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+# Credentials
+.env
+.env.*
+!.env.example
+*credentials*.json
+*secrets*.json
+# Local editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

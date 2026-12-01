@@ -1,0 +1,11 @@
+# Reference dependencies; versions from the original Colab run were not captured.
+requests
+beautifulsoup4
+PyMuPDF
+numpy
+sentence-transformers
+faiss-cpu
+torch
+transformers
+accelerate
+sentencepiece
